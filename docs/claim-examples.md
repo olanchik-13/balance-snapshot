@@ -9,6 +9,8 @@ snapshotId = activeSnapshotId()
 claimValue = balanceAt(account)
 ```
 
+The active snapshot changes only when the owner calls `snapshot()`.
+
 ## Fixed snapshot
 
 ```text
