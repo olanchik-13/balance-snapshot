@@ -27,4 +27,4 @@ Deploy the single `BalanceSnapshot.sol` file with solc 0.8.20 or newer.
 
 ## Owner rotation
 
-Use `transferOwnership` to move control to a multisig or operations account. Confirm the new owner before creating another snapshot.
+Use `transferOwnership` to move control to a multisig or operations account. Confirm the new owner with `owner()` before creating another snapshot. Keep the previous owner available until the transfer is verified.
